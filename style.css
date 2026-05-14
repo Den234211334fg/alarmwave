@@ -1,0 +1,349 @@
+/* =============================================
+   AlarmWave — Global Styles
+   Лабораторна робота №1, Web-дизайн
+   ============================================= */
+
+:root {
+  --aw-primary:   #1a73e8;
+  --aw-primary-d: #1558b0;
+  --aw-accent:    #fbbc04;
+  --aw-dark:      #1e2230;
+  --aw-dark2:     #252b3b;
+  --aw-surface:   #ffffff;
+  --aw-bg:        #f0f4f8;
+  --aw-text:      #1e2230;
+  --aw-muted:     #6b7a90;
+  --aw-border:    #dde3ed;
+  --aw-active-ring: rgba(26,115,232,0.18);
+  --aw-radius:    14px;
+  --aw-shadow:    0 2px 16px rgba(26,115,232,.10);
+}
+
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--aw-bg);
+  color: var(--aw-text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- NAVBAR ---- */
+.aw-navbar {
+  background: var(--aw-dark) !important;
+  box-shadow: 0 2px 12px rgba(0,0,0,.25);
+  padding-top: .75rem;
+  padding-bottom: .75rem;
+}
+
+.aw-brand-icon { color: var(--aw-accent); font-size: 1.4rem; }
+.aw-brand-icon-sm { color: var(--aw-accent); font-size: 1rem; }
+
+.aw-navbar .nav-link {
+  color: rgba(255,255,255,.75) !important;
+  border-radius: 8px;
+  padding: .4rem .75rem !important;
+  transition: background .2s, color .2s;
+}
+.aw-navbar .nav-link:hover,
+.aw-navbar .nav-link.active {
+  background: rgba(255,255,255,.12);
+  color: #fff !important;
+}
+
+/* ---- MAIN ---- */
+.aw-main { flex: 1; }
+
+/* ---- CARD ---- */
+.aw-card {
+  background: var(--aw-surface);
+  border-radius: var(--aw-radius);
+  box-shadow: var(--aw-shadow);
+  border: 1px solid var(--aw-border);
+}
+
+/* ---- ICON CIRCLE ---- */
+.aw-icon-circle {
+  width: 72px; height: 72px;
+  background: linear-gradient(135deg, var(--aw-primary) 0%, #4a9af5 100%);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff;
+}
+
+/* ---- AVATAR ---- */
+.aw-avatar {
+  width: 90px; height: 90px;
+  background: linear-gradient(135deg, var(--aw-primary) 0%, #4a9af5 100%);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff;
+}
+
+/* ---- TITLES ---- */
+.aw-title { color: var(--aw-dark); }
+.aw-section-title { color: var(--aw-dark); }
+
+/* ---- INPUTS ---- */
+.aw-input {
+  border-color: var(--aw-border);
+  border-radius: 0 8px 8px 0 !important;
+  font-size: .95rem;
+  transition: border-color .2s, box-shadow .2s;
+}
+.aw-input:focus {
+  border-color: var(--aw-primary);
+  box-shadow: 0 0 0 3px var(--aw-active-ring);
+}
+.aw-input-icon {
+  background: #f5f8ff;
+  border-color: var(--aw-border);
+  color: var(--aw-muted);
+  border-radius: 8px 0 0 8px !important;
+}
+
+.aw-radio:checked { background-color: var(--aw-primary); border-color: var(--aw-primary); }
+
+/* ---- BUTTONS ---- */
+.aw-btn-primary {
+  background: linear-gradient(135deg, var(--aw-primary) 0%, #4a9af5 100%);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  transition: opacity .2s, transform .1s;
+}
+.aw-btn-primary:hover { opacity: .9; color: #fff; transform: translateY(-1px); }
+.aw-btn-primary:active { transform: translateY(0); }
+
+.aw-btn-outline {
+  border: 2px solid var(--aw-primary);
+  color: var(--aw-primary);
+  border-radius: 10px;
+  background: transparent;
+  transition: background .2s, color .2s;
+}
+.aw-btn-outline:hover { background: var(--aw-primary); color: #fff; }
+
+.aw-btn-icon {
+  background: #f0f4ff;
+  border: 1px solid var(--aw-border);
+  color: var(--aw-primary);
+  border-radius: 8px;
+  width: 34px; height: 34px;
+  padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background .2s;
+}
+.aw-btn-icon:hover { background: var(--aw-primary); color: #fff; }
+
+.aw-btn-icon-danger {
+  background: #fff0f0;
+  border: 1px solid #ffd6d6;
+  color: #d93025;
+  border-radius: 8px;
+  width: 34px; height: 34px;
+  padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background .2s;
+}
+.aw-btn-icon-danger:hover { background: #d93025; color: #fff; }
+
+/* ---- LINK ---- */
+.aw-link { color: var(--aw-primary); text-decoration: none; font-weight: 500; }
+.aw-link:hover { text-decoration: underline; color: var(--aw-primary-d); }
+
+/* ---- DIVIDER ---- */
+.aw-divider {
+  display: flex; align-items: center; gap: 1rem;
+  color: var(--aw-muted); font-size: .85rem;
+}
+.aw-divider::before, .aw-divider::after {
+  content: ''; flex: 1; height: 1px; background: var(--aw-border);
+}
+
+/* ---- BADGE ---- */
+.aw-badge {
+  display: inline-flex; align-items: center;
+  background: #e8f0fe;
+  color: var(--aw-primary);
+  border-radius: 20px;
+  padding: .25rem .75rem;
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+/* ---- PROFILE TABLE ---- */
+.aw-table { border-collapse: separate; border-spacing: 0; }
+.aw-table tr:not(:last-child) td,
+.aw-table tr:not(:last-child) th { border-bottom: 1px solid var(--aw-border); }
+.aw-table-label {
+  width: 45%;
+  color: var(--aw-muted);
+  font-weight: 600;
+  font-size: .9rem;
+  padding: .85rem 1rem .85rem 0;
+}
+.aw-table td { padding: .85rem 0; font-size: .95rem; }
+
+/* ---- STAT BOX ---- */
+.aw-stat-box {
+  background: #f5f8ff;
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid var(--aw-border);
+}
+.aw-stat-num { font-size: 1.8rem; font-weight: 800; color: var(--aw-primary); line-height: 1; }
+.aw-stat-label { font-size: .78rem; color: var(--aw-muted); margin-top: .25rem; }
+
+/* ---- ABOUT LOGO ---- */
+.aw-logo-big {
+  width: 120px; height: 120px;
+  background: linear-gradient(135deg, var(--aw-primary) 0%, #4a9af5 100%);
+  border-radius: 30px;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-size: 3.5rem;
+  box-shadow: 0 8px 32px rgba(26,115,232,.3);
+}
+
+/* ---- FEATURE CARDS ---- */
+.aw-feature-card {
+  background: var(--aw-surface);
+  border-radius: var(--aw-radius);
+  border: 1px solid var(--aw-border);
+  box-shadow: var(--aw-shadow);
+  transition: transform .2s, box-shadow .2s;
+}
+.aw-feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(26,115,232,.15); }
+.aw-feature-icon {
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, var(--aw-primary), #4a9af5);
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: #fff;
+  margin: 0 auto;
+}
+
+/* ---- TECH ITEMS ---- */
+.aw-tech-item {
+  display: flex; align-items: center;
+  background: #f5f8ff;
+  border-radius: 10px;
+  padding: .6rem 1rem;
+  border: 1px solid var(--aw-border);
+  font-weight: 600; font-size: .9rem;
+}
+
+/* ---- CLOCK ---- */
+.aw-clock-display {
+  font-size: clamp(3rem, 12vw, 6rem);
+  font-weight: 800;
+  color: var(--aw-dark);
+  letter-spacing: .04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- ALARM CARDS ---- */
+.aw-alarm-card {
+  background: var(--aw-surface);
+  border-radius: var(--aw-radius);
+  border: 1px solid var(--aw-border);
+  padding: 1rem 1.25rem;
+  box-shadow: var(--aw-shadow);
+  transition: box-shadow .2s;
+}
+.aw-alarm-card:hover { box-shadow: 0 4px 20px rgba(26,115,232,.14); }
+.aw-alarm-card.active-alarm { border-left: 4px solid var(--aw-primary); }
+
+.aw-alarm-time {
+  font-size: 1.6rem; font-weight: 800;
+  color: var(--aw-primary);
+  min-width: 70px;
+  font-variant-numeric: tabular-nums;
+}
+.aw-alarm-time.inactive { color: var(--aw-muted); }
+
+/* ---- DAY CHIPS ---- */
+.aw-day-chip {
+  display: inline-block;
+  background: #e8f0fe;
+  color: var(--aw-primary);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: .72rem;
+  font-weight: 600;
+  margin-right: 2px;
+}
+
+/* ---- DAY PICKER BUTTONS ---- */
+.aw-day-btn {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--aw-border);
+  background: #fff;
+  color: var(--aw-muted);
+  font-size: .78rem; font-weight: 700;
+  cursor: pointer;
+  transition: all .2s;
+  padding: 0;
+}
+.aw-day-btn:hover { border-color: var(--aw-primary); color: var(--aw-primary); }
+.aw-day-btn.active {
+  background: var(--aw-primary);
+  border-color: var(--aw-primary);
+  color: #fff;
+}
+
+/* ---- SWITCH ---- */
+.aw-switch { width: 2.75em; height: 1.5em; cursor: pointer; }
+.aw-switch:checked { background-color: var(--aw-primary); border-color: var(--aw-primary); }
+
+/* ---- NEXT ALARM ---- */
+.aw-next-alarm {
+  background: linear-gradient(135deg, var(--aw-dark) 0%, var(--aw-dark2) 100%);
+  border-radius: var(--aw-radius);
+  color: #fff;
+}
+.aw-next-icon {
+  width: 48px; height: 48px;
+  background: var(--aw-accent);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: var(--aw-dark); flex-shrink: 0;
+}
+
+/* ---- MODAL ---- */
+.aw-modal { border-radius: var(--aw-radius); }
+.aw-ring-icon {
+  width: 80px; height: 80px;
+  background: linear-gradient(135deg, var(--aw-primary), #4a9af5);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.2rem; color: #fff;
+  margin: 0 auto;
+  animation: ring-pulse 1s ease-in-out infinite alternate;
+}
+@keyframes ring-pulse {
+  from { box-shadow: 0 0 0 0 rgba(26,115,232,.5); }
+  to   { box-shadow: 0 0 0 16px rgba(26,115,232,0); }
+}
+.aw-modal-time { font-size: 2.5rem; font-weight: 800; color: var(--aw-primary); }
+
+/* ---- FOOTER ---- */
+.aw-footer {
+  background: var(--aw-dark);
+  color: rgba(255,255,255,.8);
+  margin-top: auto;
+}
+.aw-footer .text-muted { color: rgba(255,255,255,.45) !important; }
+.aw-footer .fw-bold { color: #fff; }
+
+/* ---- RESPONSIVE TWEAKS ---- */
+@media (max-width: 576px) {
+  .aw-alarm-time { font-size: 1.3rem; }
+  .aw-clock-display { font-size: 3rem; }
+  .aw-logo-big { width: 90px; height: 90px; font-size: 2.5rem; border-radius: 22px; }
+}

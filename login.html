@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вхід — AlarmWave</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark aw-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="bi bi-alarm-fill aw-brand-icon"></i>
+      <span class="fw-bold">AlarmWave</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house me-1"></i>Будильники</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-info-circle me-1"></i>Про додаток</a></li>
+        <li class="nav-item"><a class="nav-link" href="profile.html"><i class="bi bi-person me-1"></i>Профіль</a></li>
+        <li class="nav-item"><a class="nav-link" href="register.html"><i class="bi bi-person-plus me-1"></i>Реєстрація</a></li>
+        <li class="nav-item"><a class="nav-link active" href="login.html"><i class="bi bi-box-arrow-in-right me-1"></i>Вхід</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="aw-main d-flex align-items-center justify-content-center py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-sm-10 col-md-7 col-lg-4">
+        <div class="aw-card p-4 p-md-5">
+          <div class="text-center mb-4">
+            <div class="aw-icon-circle mx-auto mb-3">
+              <i class="bi bi-box-arrow-in-right fs-2"></i>
+            </div>
+            <h1 class="h3 fw-bold aw-title">Вхід до акаунту</h1>
+            <p class="text-muted small">З поверненням! Введіть свої дані.</p>
+          </div>
+
+          <div id="formAlert"></div>
+
+          <form id="loginForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label fw-semibold" for="loginEmail">Email</label>
+              <div class="input-group">
+                <span class="input-group-text aw-input-icon"><i class="bi bi-envelope"></i></span>
+                <input type="email" class="form-control aw-input" id="loginEmail" placeholder="example@email.com" required />
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label fw-semibold" for="loginPass">Пароль</label>
+              <div class="input-group">
+                <span class="input-group-text aw-input-icon"><i class="bi bi-lock"></i></span>
+                <input type="password" class="form-control aw-input" id="loginPass" placeholder="Ваш пароль" required />
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="rememberMe" />
+                <label class="form-check-label small" for="rememberMe">Запам'ятати мене</label>
+              </div>
+              <a href="#" class="aw-link small">Забули пароль?</a>
+            </div>
+
+            <button type="submit" class="btn aw-btn-primary w-100 py-2 fw-semibold">
+              <i class="bi bi-box-arrow-in-right me-2"></i>Увійти
+            </button>
+
+            <div class="aw-divider my-4">або</div>
+
+            <p class="text-center text-muted small mb-0">
+              Ще немає акаунту? <a href="register.html" class="aw-link">Зареєструватись</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="aw-footer py-4">
+  <div class="container text-center">
+    <div class="d-flex align-items-center justify-content-center gap-2 mb-1">
+      <i class="bi bi-alarm-fill aw-brand-icon-sm"></i>
+      <span class="fw-bold">AlarmWave</span>
+    </div>
+    <p class="text-muted small mb-0">&copy; 2025 AlarmWave. Лабораторна робота №1 — Web-дизайн.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
