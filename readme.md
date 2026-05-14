@@ -34,6 +34,4 @@
 - Bootstrap Icons
 - JavaScript 
 
-## Посилання
 
-- **GitHub Pages:** _(вставте посилання виду https://username.github.io/repository)_
